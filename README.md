@@ -1,0 +1,2 @@
+# NEWS-WEBSITE
+not responsive
